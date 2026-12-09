@@ -718,7 +718,7 @@ def webhook():
         send_telegram(
             chat_id,
             f"Karka AI by Pranila Infotech.\n"
-            f"✅ Target Chat/Channel ({target_id}) தினசரி 10 MCQ Quiz Poll-க்கு செட் செய்யப்பட்டது (06:30 AM IST).",
+            f"✅ Target Chat/Channel ({target_id}) தினசரி 10 MCQ Quiz Poll-க்கு செட் செய்யப்பட்டது (11:40 AM IST).",
         )
         return "ok", 200
 
